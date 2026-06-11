@@ -1,0 +1,90 @@
+.msg-system {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  padding: 0.3rem 1rem;
+  margin: 0.25rem auto;
+}
+.msg-system-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.6;
+  flex-shrink: 0;
+}
+
+.msg-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.55rem;
+  animation: msgIn 0.22s ease;
+}
+.msg-row--own { flex-direction: row-reverse; }
+
+@keyframes msgIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.msg-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.78rem;
+  color: #fff;
+  flex-shrink: 0;
+  margin-bottom: 20px;
+}
+
+.msg-body {
+  display: flex;
+  flex-direction: column;
+  max-width: 65%;
+  gap: 3px;
+}
+.msg-row--own .msg-body { align-items: flex-end; }
+
+.msg-username {
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding-left: 0.35rem;
+  letter-spacing: 0.01em;
+}
+
+.msg-bubble {
+  padding: 0.6rem 1rem;
+  border-radius: 18px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.msg-bubble--other {
+  background: var(--bubble-other);
+  border: 1px solid var(--border);
+  border-bottom-left-radius: 5px;
+  color: var(--text);
+}
+
+.msg-bubble--own {
+  background: var(--bubble-own);
+  border: 1px solid rgba(79,122,255,0.25);
+  border-bottom-right-radius: 5px;
+  color: var(--text);
+}
+
+.msg-time {
+  font-size: 0.68rem;
+  color: var(--text-faint);
+  padding: 0 0.35rem;
+}
